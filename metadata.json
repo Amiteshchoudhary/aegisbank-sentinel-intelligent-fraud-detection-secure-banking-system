@@ -1,0 +1,8 @@
+{
+  "name": "AegisBank Sentinel — Intelligent Fraud Detection & Secure Banking System",
+  "description": "Smart Banking. Real-Time Fraud Detection. Intelligent Security. Full-stack banking simulation with real-time Random Forest ML fraud detection, configurable risk scoring, secondary OTP authentication, SQLite ledger, and complete Java Swing + Python FastAPI repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

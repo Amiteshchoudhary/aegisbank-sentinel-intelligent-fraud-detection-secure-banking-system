@@ -1,0 +1,20 @@
+# Java / Maven
+java-banking-app/target/
+*.class
+*.jar
+
+# Python
+python-ml-service/.venv/
+python-ml-service/__pycache__/
+python-ml-service/**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local SQLite & Serialized Models
+*.sqlite
+*.db
+*.sqlite-wal
+*.sqlite-shm
+python-ml-service/models/*.joblib
+python-ml-service/datasets/*.csv
+.env
