@@ -1,3 +1,6 @@
+<img width="1908" height="966" alt="image" src="https://github.com/user-attachments/assets/cc63ce00-a692-4328-9aed-803493972304" />
+
+
 # 🛡️ AegisBank Sentinel
 ### AI-Powered Intelligent Fraud Detection & Secure Banking System
 
